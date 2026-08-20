@@ -1,0 +1,6 @@
+{
+  "name": "RL Tic-Tac-Toe Master",
+  "description": "An interactive Tic Tac Toe game powered by Goal-Directed Reinforcement Learning (Q-Learning, TD-Value Iteration, and MCTS) featuring dynamic difficulty levels, live policy visualizers, and interactive RL training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
